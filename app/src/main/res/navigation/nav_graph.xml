@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/travelAgencyList">
+
+    <fragment
+        android:id="@+id/travelAgencyList"
+        android:name="pnzgu.rmp.travelagencyapp.travelagencylist.TravelAgencyListFragment"
+        android:label="Список турагентств"
+        tools:layout="@layout/fragment_travel_agency_list">
+
+        <action
+            android:id="@+id/actionAgencyListToAgencyInfo"
+            app:destination="@id/travelAgencyInfo">
+
+            <argument
+                android:name="agencyId"
+                app:argType="long" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/travelAgencyInfo"
+        android:name="pnzgu.rmp.travelagencyapp.travelagencyinfo.TravelAgencyInfoFragment"
+        android:label="Информация об агентстве"
+        tools:layout="@layout/fragment_travel_agency_info">
+
+        <argument
+            android:name="agencyId"
+            app:argType="long" />
+    </fragment>
+</navigation>

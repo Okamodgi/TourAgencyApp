@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Закруглённые углы -->
+    <corners android:radius="20dp" />
+
+    <!-- Толщина и цвет рамки (stroke) -->
+    <stroke
+        android:width="2dp"
+        android:color="#CCCCCC" />
+
+    <!-- Внутренние отступы (padding) для текста внутри -->
+    <padding
+        android:left="20dp"
+        android:right="20dp"
+        android:top="20dp"
+        android:bottom="20dp" />
+
+    <!-- Без заливки — background прозрачный -->
+    <!-- solid android:color="#00000000" не нужен, если не указан solid — фон по умолчанию прозрачный -->
+
+</shape>

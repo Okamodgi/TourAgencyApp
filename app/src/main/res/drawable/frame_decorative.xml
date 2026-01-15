@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="36dp"
+    android:viewportWidth="120"
+    android:viewportHeight="36">
+
+    <!-- Внешняя линия — тёмно-серый в светлой теме, светло-серый в тёмной -->
+    <path
+        android:strokeColor="?android:attr/textColorPrimary"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M8,6 H112 V30 H8 V6" />
+
+    <!-- Внутренняя линия — чуть светлее/темнее -->
+    <path
+        android:strokeColor="?android:attr/textColorSecondary"
+        android:strokeWidth="0.8"
+        android:fillColor="#00000000"
+        android:pathData="M10,8 H110 V28 H10 V8" />
+
+    <!-- Уголки — минималистичные, но узнаваемые -->
+    <!-- Левый верхний -->
+    <path
+        android:strokeColor="?android:attr/textColorPrimary"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M5,9 L8,9 L8,6
+                            M8,8 L7,8 L7,9" />
+
+    <!-- Правый верхний -->
+    <path
+        android:strokeColor="?android:attr/textColorPrimary"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M115,9 L112,9 L112,6
+                            M112,8 L113,8 L113,9" />
+
+    <!-- Левый нижний -->
+    <path
+        android:strokeColor="?android:attr/textColorPrimary"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M5,27 L8,27 L8,30
+                            M8,28 L7,28 L7,27" />
+
+    <!-- Правый нижний -->
+    <path
+        android:strokeColor="?android:attr/textColorPrimary"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M115,27 L112,27 L112,30
+                            M112,28 L113,28 L113,27" />
+
+</vector>
